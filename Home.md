@@ -6,15 +6,20 @@ Para garantir a precisão das métricas de saúde, a lógica de negócios foi is
 
 ### A. Índice de Massa Corporal (IMC)
 A fórmula padrão da OMS foi utilizada:
-$$ IMC = \frac{peso (kg)}{altura (m)^2} $$
 
-### B. Taxa Metabólica Basal (TMB)
+$$IMC = \frac{peso\ (kg)}{altura\ (m)^2}$$
+
+## B. Taxa Metabólica Basal (TMB)
+
 Utilizou-se a equação de **Mifflin-St Jeor**, considerada atualmente uma das mais precisas para estimar o gasto calórico em repouso.
 
-*   **Homens:**
-    $$ TMB = (10 \times peso) + (6.25 \times altura_{cm}) - (5 \times idade) + 5 $$
-*   **Mulheres:**
-    $$ TMB = (10 \times peso) + (6.25 \times altura_{cm}) - (5 \times idade) - 161 $$
+**Homens:**
+
+$$TMB = (10 \times peso) + (6.25 \times altura_{cm}) - (5 \times idade) + 5$$
+
+**Mulheres:**
+
+$$TMB = (10 \times peso) + (6.25 \times altura_{cm}) - (5 \times idade) - 161$$
 
 ### C. Peso Ideal
 Foi implementada a **Fórmula de Devine (1974)**, que calcula o peso ideal baseada na altura acima de 5 pés (152.4 cm).
