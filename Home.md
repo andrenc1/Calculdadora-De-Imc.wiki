@@ -62,12 +62,3 @@ O aplicativo segue estritamente o padrão **MVVM (Model-View-ViewModel)**.
 Foi implementado um `FileProvider` para permitir a exportação segura de arquivos. O app gera um arquivo `.csv` na pasta de cache e utiliza uma `Intent` com a flag `ACTION_SEND` para compartilhar o arquivo com outros apps (Gmail, WhatsApp, Drive), demonstrando interoperabilidade do sistema Android.
 
 ---
-
-## 4. Melhorias Futuras
-
-Para versões futuras do aplicativo, sugerem-se as seguintes evoluções:
-
-1.  **Autenticação de Usuário:** Implementar login (Firebase Auth) para permitir múltiplos perfis de usuário no mesmo dispositivo.
-2.  **Sincronização em Nuvem:** Integrar com Firebase Firestore ou API REST própria para fazer backup dos dados na nuvem, permitindo que o usuário troque de celular sem perder o histórico.
-3.  **Notificações Push:** Implementar `WorkManager` para agendar lembretes locais semanais, incentivando o usuário a atualizar seu peso.
-4.  **Integração com Wearables:** Leitura automática de passos ou calorias via Google Fit API / Health Connect.
